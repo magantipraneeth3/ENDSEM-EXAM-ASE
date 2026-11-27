@@ -24,7 +24,7 @@ public class Canteen {
         choice = sc.nextInt();
 
         System.out.print("Enter quantity: ");
-        quantity = sc.nextInt();
+        quantity = sc.nextInt()
 
         if (choice == 1) {
             price = 30;
@@ -45,12 +45,12 @@ public class Canteen {
         total = price * quantity;
 
         if (total > 200) {
-            discount = 10;
+            discount = 10
         }
 
         int finalBill = total - discount;
 
-        System.out.println("========== BILL ==========");
+        System.out
         System.out.println("Item Price: " + price);
         System.out.println("Quantity: " + quantity);
         System.out.println("Total Amount: " + total);
