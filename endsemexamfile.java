@@ -8,7 +8,7 @@ public static void main(String args[]) {
 
     int choice;
     int discount = 0;
-    int unusedVariable = 100;
+
     String canteenName = "College Canteen";
 
     System.out.println("===== COLLEGE CANTEEN =====");
