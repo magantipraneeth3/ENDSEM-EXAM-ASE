@@ -10,7 +10,6 @@ public static void main(String args[]) {
 
     System.out.println("===== COLLEGE CANTEEN =====");
     System.out.println("1. Idly - Rs. 30");
-    
 
     System.out.print("Enter your choice: ");
     choice = sc.nextInt();
