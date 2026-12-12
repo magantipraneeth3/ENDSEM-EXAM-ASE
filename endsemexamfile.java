@@ -6,7 +6,6 @@ public static void main(String args[]) {
     int choice;
     int discount = 0;
     String canteenName = "College Canteen";
-
     System.out.println("===== COLLEGE CANTEEN =====");
     System.out.println("1. Idly - Rs. 30");
 
