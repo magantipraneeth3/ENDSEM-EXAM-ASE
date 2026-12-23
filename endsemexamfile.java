@@ -1,6 +1,8 @@
 static int price = 0;
 static int quantity = 0;
 static int total = 0;
+
+
 public static void main(String args[]) {
     Scanner sc = new Scanner(System.in);
     int choice;
