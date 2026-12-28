@@ -12,7 +12,6 @@ public static void main(String args[]) {
     choice = sc.nextInt();
     System.out.print("Enter quantity: ");
     quantity = sc.nextInt();
-
     if (choice == 1) {
         price = 30;
     }
