@@ -15,6 +15,8 @@ public static void main(String args[]) {
     if (choice == 1) {
         price = 30;
     }
+
+        
     else if (choice == 2) {
         price = 40;
     }
